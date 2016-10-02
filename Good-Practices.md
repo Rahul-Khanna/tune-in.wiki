@@ -14,6 +14,10 @@ Always Comment Your Code!!!!
 
     No point in writing code if no one else can read it, remember this is a team project  
 
+Starting and Stopping the Cloud Instances:  
+
+    Always remember to start and stop and cloud instance before working with something in the cloud and after you
+    are done for the day. That shit costs $$$$.  
 
 Any questions on how to deploy to the server for now ask Rahul, we will be setting up a deploy process when needed  
 
