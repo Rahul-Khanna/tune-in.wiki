@@ -24,6 +24,7 @@
         c) Metadata  
         d) hit edit and paste  
      7. now run your regular ssh command like so: ssh -i ~/.ssh/googleCloudKey dev@serverIP  
+        a) ensure that the instance is up on running, you check this on the console
 
      The dev user is for testing purposes you so can push code to it whenever  
 
