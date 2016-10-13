@@ -44,5 +44,5 @@ Get a list of a user's playlists, both owned and followed
     you can request only certain fields (make the request faster)  
 
 
-Might Have to rely on Last.fm and Spotify Search to get updated tracks of an artist, as Spotify doesn't offer that service 
+Might Have to rely on Last.fm and Spotify Search to get updated tracks of an artist, as Spotify doesn't offer that service   
 Question I posted on Stack: http://stackoverflow.com/questions/40020946/how-to-get-all-songs-of-an-artist-on-spoitfy   
